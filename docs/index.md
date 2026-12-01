@@ -308,6 +308,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P1115 | [最大子段和](https://www.luogu.com.cn/problem/P1115) | C-style (legacy) | [Code](../solutions/luogu/Luogu-P1115_%28C%29.cpp) |
 | P1116 | [车厢重组](https://www.luogu.com.cn/problem/P1116) | — | [Code](../solutions/luogu/Luogu-P1116.cpp) |
 | P11199 | [\[JOIG 2024\] ダンス / Dance](https://www.luogu.com.cn/problem/P11199) | — | [Code](../solutions/luogu/Luogu-P11199.cpp) |
+| P1120 | [P1120 \[CERC 1995\] 小木棍](https://www.luogu.com.cn/problem/P1120) | — | [Code](../solutions/luogu/Luogu-P1120.cpp) |
 | P1121 | [环状最大两段子段和](https://www.luogu.com.cn/problem/P1121) | — | [Code](../solutions/luogu/Luogu-P1121.cpp) |
 | P1122 | [最大子树和](https://www.luogu.com.cn/problem/P1122) | — | [Code](../solutions/luogu/Luogu-P1122.cpp) |
 | P1125 | [\[NOIP 2008 提高组\] 笨小猴](https://www.luogu.com.cn/problem/P1125) | — | [Code](../solutions/luogu/Luogu-P1125.cpp) |
