@@ -416,6 +416,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P1699 | [\[USACO19OPEN\] Bucket Brigade B](https://www.luogu.com.cn/problem/P1699) | — | [Code](../solutions/luogu/Luogu-P1699.cpp) |
 | P1706 | [全排列问题](https://www.luogu.com.cn/problem/P1706) | — | [Code](../solutions/luogu/Luogu-P1706.cpp) |
 | P1725 | [琪露诺](https://www.luogu.com.cn/problem/P1725) | — | [Code](../solutions/luogu/Luogu-P1725.cpp) |
+| P1746 | [离开中山路](https://www.luogu.com.cn/problem/P1746) | — | [Code](../solutions/luogu/Luogu-P1746.cpp) |
 | P1749 | [\[入门赛 #19\] 分饼干 II](https://www.luogu.com.cn/problem/P1749) | — | [Code](../solutions/luogu/Luogu-P1749.cpp) |
 | P1754 | [P1754 球迷购票问题](https://www.luogu.com.cn/problem/P1754) | — | [Code](../solutions/luogu/Luogu-P1754.cpp) |
 | P1765 | [手机](https://www.luogu.com.cn/problem/P1765) | — | [Code](../solutions/luogu/Luogu-P1765.cpp) |
@@ -458,6 +459,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P2249 | [【深基13.例1】查找](https://www.luogu.com.cn/problem/P2249) | — | [Code](../solutions/luogu/Luogu-P2249.cpp) |
 | P2251 | [质量检测](https://www.luogu.com.cn/problem/P2251) | — | [Code](../solutions/luogu/Luogu-P2251.cpp) |
 | P2265 | [路边的水沟](https://www.luogu.com.cn/problem/P2265) | — | [Code](../solutions/luogu/Luogu-P2265.cpp) |
+| P2298 | [Mzc和男家丁的游戏](https://www.luogu.com.cn/problem/P2298) | — | [Code](../solutions/luogu/Luogu-P2298.cpp) |
 | P2357 | [守墓人](https://www.luogu.com.cn/problem/P2357) | — | [Code](../solutions/luogu/Luogu-P2357.cpp) |
 | P2367 | [语文成绩](https://www.luogu.com.cn/problem/P2367) | — | [Code](../solutions/luogu/Luogu-P2367.cpp) |
 | P2392 | [kkksc03考前临时抱佛脚](https://www.luogu.com.cn/problem/P2392) | — | [Code](../solutions/luogu/Luogu-P2392.cpp) |
