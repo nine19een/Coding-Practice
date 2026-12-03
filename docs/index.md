@@ -393,6 +393,8 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P1462 | [通往奥格瑞玛的道路](https://www.luogu.com.cn/problem/P1462) | — | [Code](../solutions/luogu/Luogu-P1462.cpp) |
 | P1496 | [火烧赤壁](https://www.luogu.com.cn/problem/P1496) | 排序合并区间 | [Code](../solutions/luogu/Luogu-P1496%28sort%29.cpp) |
 | P1496 | [火烧赤壁](https://www.luogu.com.cn/problem/P1496) | 离散化+差分 | [Code](../solutions/luogu/Luogu-P1496%28diff%29.cpp) |
+| P1506 | [拯救 oibh 总部](https://www.luogu.com.cn/problem/P1506) | — | [Code](../solutions/luogu/Luogu-P1506.cpp) |
+| P1535 | [\[USACO08MAR\] Cow Travelling S](https://www.luogu.com.cn/problem/P1535) | — | [Code](../solutions/luogu/Luogu-P1535.cpp) |
 | P1540 | [\[NOIP 2010 提高组\] 机器翻译](https://www.luogu.com.cn/problem/P1540) | — | [Code](../solutions/luogu/Luogu-P1540.cpp) |
 | P1540 | [\[NOIP 2010 提高组\] 机器翻译](https://www.luogu.com.cn/problem/P1540) | unordered\_set + queue; legacy: rewrite | [Code](../solutions/luogu/Luogu-P1540%28rewrite%29.cpp) |
 | P1548 | [\[NOIP 1997 普及组\] 棋盘问题](https://www.luogu.com.cn/problem/P1548) | — | [Code](../solutions/luogu/Luogu-P1548.cpp) |
