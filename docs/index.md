@@ -325,6 +325,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P1157 | [组合的输出](https://www.luogu.com.cn/problem/P1157) | — | [Code](../solutions/luogu/Luogu-P1157.cpp) |
 | P1160 | [队列安排](https://www.luogu.com.cn/problem/P1160) | STL list | [Code](../solutions/luogu/Luogu-P1160%28STL%29.cpp) |
 | P1160 | [队列安排](https://www.luogu.com.cn/problem/P1160) | 手写数组模拟链表 | [Code](../solutions/luogu/Luogu-P1160%28without_STL%29.cpp) |
+| P1161 | [开灯](https://www.luogu.com.cn/problem/P1161) | — | [Code](../solutions/luogu/Luogu-P1161.cpp) |
 | P1162 | [填涂颜色](https://www.luogu.com.cn/problem/P1162) | 由内向外BFS | [Code](../solutions/luogu/Luogu-P1162%28From-Inside-To-Outside%29.cpp) |
 | P1162 | [填涂颜色](https://www.luogu.com.cn/problem/P1162) | 由外向内BFS | [Code](../solutions/luogu/Luogu-P1162%28From-Outside-To-Inside%29.cpp) |
 | P1164 | [小A点菜](https://www.luogu.com.cn/problem/P1164) | — | [Code](../solutions/luogu/Luogu-P1164.cpp) |
@@ -485,6 +486,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P2895 | [\[USACO08FEB\] Meteor Shower S](https://www.luogu.com.cn/problem/P2895) | — | [Code](../solutions/luogu/Luogu-P2895.cpp) |
 | P2911 | [\[USACO08OCT\] Bovine Bones G](https://www.luogu.com.cn/problem/P2911) | C-style (legacy) | [Code](../solutions/luogu/Luogu-P2911_%28C%29.cpp) |
 | P2912 | [\[USACO08OCT\] Pasture Walking G](https://www.luogu.com.cn/problem/P2912) | — | [Code](../solutions/luogu/Luogu-P2912.cpp) |
+| P2937 | [\[USACO09JAN\] Laserphones S](https://www.luogu.com.cn/problem/P2937) | — | [Code](../solutions/luogu/Luogu-P2937.cpp) |
 | P2939 | [\[USACO09FEB\] Revamping Trails G](https://www.luogu.com.cn/problem/P2939) | — | [Code](../solutions/luogu/Luogu-P2939.cpp) |
 | P2957 | [\[USACO09OCT\] Barn Echoes G](https://www.luogu.com.cn/problem/P2957) | — | [Code](../solutions/luogu/Luogu-P2957.cpp) |
 | P3128 | [\[USACO15DEC\] Max Flow P](https://www.luogu.com.cn/problem/P3128) | — | [Code](../solutions/luogu/Luogu-P3128.cpp) |
