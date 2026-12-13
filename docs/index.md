@@ -241,6 +241,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | B2160 | [病人排队](https://www.luogu.com.cn/problem/B2160) | — | [Code](../solutions/luogu/Luogu-B2160.cpp) |
 | B2164 | [组合数问题](https://www.luogu.com.cn/problem/B2164) | — | [Code](../solutions/luogu/Luogu-B2164.cpp) |
 | B2166 | [查找不重复元素出现的位置](https://www.luogu.com.cn/problem/B2166) | — | [Code](../solutions/luogu/Luogu-B2166.cpp) |
+| B3628 | [机器猫斗恶龙](https://www.luogu.com.cn/problem/B3628) | — | [Code](../solutions/luogu/Luogu-B3628.cpp) |
 | B3631 | [单向链表](https://www.luogu.com.cn/problem/B3631) | — | [Code](../solutions/luogu/Luogu-B3631.cpp) |
 | B3637 | [最长上升子序列](https://www.luogu.com.cn/problem/B3637) | — | [Code](../solutions/luogu/Luogu-B3637.cpp) |
 | B3637 | [最长上升子序列](https://www.luogu.com.cn/problem/B3637) | C-style (legacy) | [Code](../solutions/luogu/Luogu-B3637_%28C%29.cpp) |
@@ -415,6 +416,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P1637 | [三元上升子序列](https://www.luogu.com.cn/problem/P1637) | — | [Code](../solutions/luogu/Luogu-P1637.cpp) |
 | P1638 | [逛画展](https://www.luogu.com.cn/problem/P1638) | — | [Code](../solutions/luogu/Luogu-P1638.cpp) |
 | P1641 | [P1641 \[SCOI2010\] 生成字符串](https://www.luogu.com.cn/problem/P1641) | — | [Code](../solutions/luogu/Luogu-P1641.cpp) |
+| P1672 | [\[USACO05FEB\] Feed Accounting S](https://www.luogu.com.cn/problem/P1672) | — | [Code](../solutions/luogu/Luogu-P1672.cpp) |
 | P1678 | [烦恼的高考志愿](https://www.luogu.com.cn/problem/P1678) | — | [Code](../solutions/luogu/Luogu-P1678.cpp) |
 | P1699 | [\[USACO19OPEN\] Bucket Brigade B](https://www.luogu.com.cn/problem/P1699) | — | [Code](../solutions/luogu/Luogu-P1699.cpp) |
 | P1706 | [全排列问题](https://www.luogu.com.cn/problem/P1706) | — | [Code](../solutions/luogu/Luogu-P1706.cpp) |
@@ -490,6 +492,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P2939 | [\[USACO09FEB\] Revamping Trails G](https://www.luogu.com.cn/problem/P2939) | — | [Code](../solutions/luogu/Luogu-P2939.cpp) |
 | P2957 | [\[USACO09OCT\] Barn Echoes G](https://www.luogu.com.cn/problem/P2957) | — | [Code](../solutions/luogu/Luogu-P2957.cpp) |
 | P3128 | [\[USACO15DEC\] Max Flow P](https://www.luogu.com.cn/problem/P3128) | — | [Code](../solutions/luogu/Luogu-P3128.cpp) |
+| P3131 | [\[USACO16JAN\] Subsequences Summing to Sevens S](https://www.luogu.com.cn/problem/P3131) | — | [Code](../solutions/luogu/Luogu-P3131.cpp) |
 | P3146 | [\[USACO16OPEN\] 248 G](https://www.luogu.com.cn/problem/P3146) | — | [Code](../solutions/luogu/Luogu-P3146.cpp) |
 | P3155 | [\[CQOI2009\] 叶子的染色](https://www.luogu.com.cn/problem/P3155) | — | [Code](../solutions/luogu/Luogu-P3155.cpp) |
 | P3156 | [【深基15.例1】询问学号](https://www.luogu.com.cn/problem/P3156) | C-style (legacy) | [Code](../solutions/luogu/Luogu-P3156_%28C%29.cpp) |
@@ -505,6 +508,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P3383 | [【模板】线性筛素数](https://www.luogu.com.cn/problem/P3383) | — | [Code](../solutions/luogu/Luogu-P3383.cpp) |
 | P3397 | [地毯](https://www.luogu.com.cn/problem/P3397) | — | [Code](../solutions/luogu/Luogu-P3397.cpp) |
 | P3398 | [仓鼠找 sugar](https://www.luogu.com.cn/problem/P3398) | — | [Code](../solutions/luogu/Luogu-P3398.cpp) |
+| P3406 | [海底高铁](https://www.luogu.com.cn/problem/P3406) | — | [Code](../solutions/luogu/Luogu-P3406.cpp) |
 | P3613 | [【深基15.例2】寄包柜](https://www.luogu.com.cn/problem/P3613) | — | [Code](../solutions/luogu/Luogu-P3613.cpp) |
 | P3698 | [\[CQOI2017\] 小Q的棋盘](https://www.luogu.com.cn/problem/P3698) | — | [Code](../solutions/luogu/Luogu-P3698.cpp) |
 | P3741 | [小果的键盘](https://www.luogu.com.cn/problem/P3741) | — | [Code](../solutions/luogu/Luogu-P3741.cpp) |
@@ -566,6 +570,7 @@ Unknown problem metadata is left unconfirmed; original headers are not changed.
 | P5743 | [【深基7.习8】猴子吃桃](https://www.luogu.com.cn/problem/P5743) | C-style (legacy) | [Code](../solutions/luogu/Luogu-P5743_%28C%29.cpp) |
 | P6033 | [\[NOIP 2004 提高组\] 合并果子 加强版](https://www.luogu.com.cn/problem/P6033) | — | [Code](../solutions/luogu/Luogu-P6033.cpp) |
 | P7113 | [\[NOIP2020\] 排水系统](https://www.luogu.com.cn/problem/P7113) | — | [Code](../solutions/luogu/Luogu-P7113.cpp) |
+| P8218 | [【深进1.例1】求区间和](https://www.luogu.com.cn/problem/P8218) | — | [Code](../solutions/luogu/Luogu-P8218.cpp) |
 | P8306 | [【模板】字典树](https://www.luogu.com.cn/problem/P8306) | — | [Code](../solutions/luogu/Luogu-P8306.cpp) |
 | P8613 | [\[蓝桥杯 2014 省 B\] 小朋友排队](https://www.luogu.com.cn/problem/P8613) | — | [Code](../solutions/luogu/Luogu-P8613.cpp) |
 | P8630 | [\[蓝桥杯 2015 国 B\] 密文搜索](https://www.luogu.com.cn/problem/P8630) | — | [Code](../solutions/luogu/Luogu-P8630.cpp) |
